@@ -53,7 +53,8 @@ Aplikasi **Sistem Manajemen Co-Working Space & Rental PC Gaming** membantu penge
 ```text
 UAS-PBO-Java-3C-Kelompok10/
 ├── README.md                    # Dokumentasi utama repositori
-├── src/                         # Kode sumber Java (Fasilitas, PCGaming, MejaDesk, MeetingRoom, MainFrame, KoneksiJava, Rekapbulanan, TestKoneksi)
+├── src/                         # Kode sumber Java
+├── lib/                         # Library JDBC driver (mysql-connector-j)
 ├── database/                    # Skrip SQL struktur tabel dan data awal (db_coworking.sql)
 ├── docs/                        # Laporan akhir (.pdf) dan gambar Class Diagram UML resolusi tinggi
 └── release/                     # Berkas aplikasi siap jalan (SistemCoworking.jar)
